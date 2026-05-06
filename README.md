@@ -15,7 +15,7 @@ A modern React news app using NewsAPI with infinite scrolling.
 - Boostrap
 
 ## Live Demo
-()
+[Click Here](https://69fac4015801a16582054cb3--endearing-cranachan-535d70.netlify.app/)
 
 ## Screeshots
 ![NEWSAPP](./Images/NewsMonkey-App.png)
